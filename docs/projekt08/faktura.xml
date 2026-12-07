@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/xsl" href="faktura.xsl"?>
+
+<Faktura>
+	<Naglowek>
+		<KodFormularza kodSystemowy="FA (3)" wersjaSchemy="1-0E">FA</KodFormularza>
+		<WariantFormularza>3</WariantFormularza>
+		<DataWytworzeniaFa>2026-12-01T10:58:43</DataWytworzeniaFa>
+		<SystemInfo>Pakiet Przedsiębiorcy - Faktura VAT</SystemInfo>
+	</Naglowek>
+	<Podmiot1>
+		<DaneIdentyfikacyjne>
+			<NIP>0000000000</NIP>
+			<Nazwa>PRZEDSIĘBIORSTWO WIELOBRANŻOWE</Nazwa>
+		</DaneIdentyfikacyjne>
+		<Adres>
+			<KodKraju>PL</KodKraju>
+			<AdresL1>ul. Ulicowa 100</AdresL1>
+			<AdresL2>00-000 WARSZAWA</AdresL2>
+		</Adres>
+	</Podmiot1>
+	<Podmiot2>
+		<DaneIdentyfikacyjne>
+			<NIP>0000000000</NIP>
+			<Nazwa>GOSPODARSTWO ROLNE</Nazwa>
+		</DaneIdentyfikacyjne>
+		<Adres>
+			<KodKraju>PL</KodKraju>
+			<AdresL1>ul. Ulicowa 1</AdresL1>
+			<AdresL2>00-000 WARSZAWA</AdresL2>
+		</Adres>
+		<JST>2</JST>
+		<GV>2</GV>
+	</Podmiot2>
+	<Fa>
+		<KodWaluty>PLN</KodWaluty>
+		<P_1>2026-12-01</P_1>
+		<P_1M>WARSZAWA</P_1M>
+		<P_2>1234 / 2026</P_2>
+		<P_6>2026-11-30</P_6>
+		<P_13_2>722.13</P_13_2>
+		<P_14_2>57.77</P_14_2>
+		<P_15>779.90</P_15>
+		<RodzajFaktury>VAT</RodzajFaktury>
+		<FaWiersz>
+			<NrWierszaFa>1</NrWierszaFa>
+			<P_7>OLEJ NAPĘDOWY</P_7> <!-- Nazwa towaru -->
+			<P_8A>litr</P_8A>		 <!-- Miara -->
+			<P_8B>110.00</P_8B>		 <!-- Ilość -->
+			<P_9A>6.56</P_9A> 		 <!-- Cena jedn. netto -->
+			<P_9B>7.09</P_9B>   	 <!-- Cena jedn. brutto -->
+			<P_11></P_11> 	 <!-- Wartość sprzedaży netto -->
+			<P_11A></P_11A> 	 <!-- Wartość sprzedaży brutto -->
+			<P_11Vat></P_11Vat> <!-- Wartość sprzedaży vat -->
+			<P_12>8</P_12> 			 <!-- Stawka Vat -->
+			<GTU>GTU_02</GTU>
+		</FaWiersz>
+		<FaWiersz>
+			<NrWierszaFa>2</NrWierszaFa>
+			<P_7>OLEJ NAPĘDOWY</P_7> <!-- Nazwa towaru -->
+			<P_8A>litr</P_8A>		 <!-- Miara -->
+			<P_8B>100.00</P_8B>		 <!-- Ilość -->
+			<P_9A>6.56</P_9A> 		 <!-- Cena jedn. netto -->
+			<P_9B>7.09</P_9B>   	 <!-- Cena jedn. brutto -->
+			<P_12>8</P_12> 			 <!-- Stawka Vat -->
+			<GTU>GTU_02</GTU>
+		</FaWiersz>
+		<FaWiersz>
+			<NrWierszaFa>3</NrWierszaFa>
+			<P_7>OLEJ POPĘDOWY</P_7> <!-- Nazwa towaru -->
+			<P_8A>litr</P_8A>		 <!-- Miara -->
+			<P_8B>100.00</P_8B>		 <!-- Ilość -->
+			<P_9A>6.56</P_9A> 		 <!-- Cena jedn. netto -->
+			<P_9B>7.09</P_9B>   	 <!-- Cena jedn. brutto -->
+			<P_12>23</P_12> 			 <!-- Stawka Vat -->
+			<GTU>GTU_02</GTU>
+		</FaWiersz>
+		<Platnosc>
+			<Zaplacono>1</Zaplacono>
+			<DataZaplaty>2026-12-01</DataZaplaty>
+			<FormaPlatnosci>1</FormaPlatnosci>
+		</Platnosc>
+	</Fa>
+</Faktura>

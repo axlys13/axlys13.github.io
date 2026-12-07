@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+
+<meta charset="UTF-8"/>
+<title>Faktura</title>
+<style>
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        background-image: url("faktura.png");
+        background-repeat: no-repeat;
+
+        margin-left: 44px;
+        margin-top: 23px;
+
+        width: 854px;
+        height: 602px;
+    }
+    .grid1 {
+        display: inline-grid;
+        grid-template-columns: 293px 19px 168px 15px 284px;
+        grid-template-rows: 88px;
+
+        margin-bottom: 6px;
+
+    }
+    .grid1 div:nth-child(odd) {
+        border: 1px solid red;
+    }
+    .grid2 {
+        display: inline-grid;
+        grid-template-columns: 779px;
+    }
+    .grid2 div {
+        border: 1px solid red;
+    }
+    .grid3 {
+        display: inline-grid;
+        grid-template-columns: 387px 4px 387px;
+        grid-template-rows: 150px;
+    }
+    .grid3 div:nth-child(odd) {
+        border: 1px solid red;
+    }
+    .towary{
+        display: grid;
+        grid-template-columns: 20px 230px 74px 51px 65px 57px 33px 57px 33px 67px 57px 33px;
+        grid-template-rows: 49px repeat(5, 24px);
+
+        border: 1px solid red;
+    }
+    .podsumowanie{
+        display: grid;
+        grid-template-columns: 48px 57px 33px 69px 57px 33px 57px 33px;
+        grid-template-rows: repeat(6, 24px);
+
+        border: 1px solid red;
+    }
+    div div div {
+        border: 1px solid red;
+    }
+
+</style>
+</head>
+<body>
+<div class="grid1">
+    <div style="
+        padding-top: 15px;
+        padding-bottom: 10px;
+        padding-left: 50px;
+        font-size: 12px; 
+        text-align: center;
+    ">
+        <div style="margin-bottom: 1px;">
+            Gospodarstwo rolne Grzegorz Morawski
+        </div>
+        <div style="margin-bottom: 1px;">
+            Obrąb 1, 06-300 Przasnysz
+        </div>
+        <div>
+            NIP
+        </div>
+    </div>
+    <div></div>
+    <div name="fakturanr">
+        <div style="
+            margin-top: 50px;
+            margin-bottom: 20px;
+            margin-left: 40px;
+            margin-right: 6px;
+        ">
+            01/12/2026
+        </div>
+    </div>
+    <div></div>
+    <div>
+        <div style="
+            margin-top: 12px;
+            margin-left: 70px;
+            margin-right: 6px;
+        ">
+            miejscowosc
+        </div>
+        <div style="
+            margin-top: 17px;
+            margin-bottom: 20px;
+            margin-left: 150px;
+            margin-right: 8px;
+
+            text-align: right;
+        ">
+            01.12.2026
+        </div>
+    </div>
+</div>
+<div class="grid2" style="grid-template-rows: 65px; 
+        margin-bottom: 6px;">
+    <div name="nabywca" style="display: grid; grid-template-columns: 1fr 1fr;">
+        <div name="nazwa" style="
+            margin-top: 12px;
+            margin-left: 150px;
+            margin-right: 5px;
+            margin-bottom: 9px;
+            width: 612px;
+
+            grid-column: 1 / 3;
+        ">
+            oeo
+        </div>
+        <div name="adres" style="
+            margin-bottom: 5px;
+            margin-left: 60px;
+            width: 550px;
+        ">
+            oeo
+        </div>
+        <div name="nip" style="
+            margin-bottom: 5px;
+            margin-left: 30px;
+            width: 120px;
+        ">
+            oeo
+        </div>
+    </div>
+</div>
+
+<div class="grid2" style="grid-template-rows: 172px; margin-bottom: 3px;">
+    <div class="towary" id="towary">
+        <div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+    </div>
+
+</div>
+<div class="grid3">
+    <div>
+        <div name="sposobterminzaplaty" style="
+            margin-left: 145px;
+        ">
+            oeo
+        </div>
+        <div name="wbanku" style="
+            margin-top:25px;
+            margin-left: 54px;
+        ">
+            oeo
+        </div>
+        <div name="nrkonta" style="
+            margin-top:7px;
+            margin-left: 54px;
+        ">
+            oeo
+        </div>
+        <div name="dozaplatyzl" style="
+            margin-top:11px;
+            margin-left: 70px;
+            display: grid; 
+            grid-template-columns: 80px 17px 40px;
+        ">
+            <div style="text-align: right;">
+                123
+            </div>
+            <div></div>
+            <div style="text-align: right;">
+                34
+            </div>
+        </div>
+    </div>
+    <div></div>
+    <div class="podsumowanie">
+        <div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div>
+    </div>
+</div>
+
+</body>
+</html>
